@@ -15,6 +15,21 @@ An advanced Python-based tool to generate custom password wordlists using user-d
 - Python
 - itertools
 - File handling
+---
+
+### ⚙️ Installation
+1.  **Clone the Repository:**
+    git clone [https://github.com/Shivam-044/MINI_SIEM.git](https://github.com/Shivam-044/password-wordlist-generator.git)
+
+    cd password-wordlist-generator
+
+👤 Author
+
+<b> Shivam Kumar </b>
+
+<i>B.Tech Computer Science (2nd Year) </i>
+
+
 
 ## ▶️ How to Run
 
