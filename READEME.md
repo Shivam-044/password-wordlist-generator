@@ -35,3 +35,6 @@ An advanced Python-based tool to generate custom password wordlists using user-d
 
 ```bash
 python main.py
+```
+
+🥹 --> ⭐
